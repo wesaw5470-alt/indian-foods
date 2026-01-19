@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Indian Foods</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #fff8f0;
+    }
+    h1 {
+      text-align: center;
+      color: #d35400;
+    }
+    .slider {
+      width: 100%;
+      height: 250px;
+      overflow: hidden;
+    }
+    .slides {
+      display: flex;
+      width: 300%;
+      animation: slide 9s infinite;
+    }
+    .slides img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    @keyframes slide {
+      0% {margin-left: 0;}
+      33% {margin-left: -100%;}
+      66% {margin-left: -200%;}
+    }
+  </style>
+</head>
+<body>
+
+<h1>🍛 Indian Foods</h1>
+
+<div class="slider">
+  <div class="slides">
+    <img src="butter.jpg">
+    <img src="biryani.jpg">
+    <img src="samosa.jpg">
+  </div>
+</div>
+
+</body>
+</html>
